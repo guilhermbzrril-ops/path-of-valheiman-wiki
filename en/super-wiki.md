@@ -278,8 +278,44 @@ $$\text{Final Damage} = (\text{Base} + \text{Flat}) \times \text{Skill Factor} \
 
 ## 8. Loot, Rarities & Complete Runic Crafting
 
-### 8.1 Loot Rules, Rarity & Azurite Mining
-* **Item Rarities:** **Common** (`0` affixes) | **Magic** (`1–2` affixes: max `1P + 1S`) | **Rare** (`3–6` affixes: max `3P + 3S`; Jewels & Trinkets: `3–4` affixes, max `2P + 2S`) | **Unique** (repaired for **`5 Azurite Dust`** at `Rune Carver Table` or `Runic Anvil`) | **Legendary** (fused at `Looking-Glass Anvil`).
+### 8.1 Loot Rules, How to Read Tooltips (`1P + 1S` vs `3P + 3S`), Rarity & Azurite Mining
+* **Item Rarities & Affix Slot Limits (`P` = `Prefix`, `S` = `Suffix`):**
+  * **`Common` (White):** `0P + 0S` (`0` random modifiers — freshly crafted at a `Workbench`/`Forge`).
+  * **`Magic` (Blue):** `1–2` modifiers, capped at **at most `1 Prefix + 1 Suffix` (`1P + 1S`)**. A Magic item can never roll 2 Prefixes or 2 Suffixes!
+  * **`Rare` (Yellow):** `3–6` modifiers, capped at **at most `3 Prefixes + 3 Suffixes` (`3P + 3S`)** *(Rare `Jewels` & `Trinkets`: `3–4` modifiers, max `2P + 2S`)*.
+  * **`Unique` (Orange):** Fixed custom name and unique mechanics (e.g., `Millstones of the Thornwall`); repaired for **`5 Azurite Dust`** at `Rune Carver Table` or `Runic Anvil`.
+  * **`Legendary` (Red):** Fused from 1 `Rare` + 1 `Unique` at the `Looking-Glass Anvil`.
+  * *(Note: **`Base properties` / Implicits** at the top of Rings, Belts, and Crossbows **do NOT count** toward `P` or `S` slots, whereas **1 `Enchantment`** from the `Rune Carver Table` **does occupy** 1 open `P` or `S` slot!)*
+* **How Item Names & Affix Tiers Appear In-Game (`Hold Alt` on Any Tooltip!):**
+  * Unlike Diablo or EpicLoot (which rename the item title to *"Shield of the Undying"*), in **Path of Valheiman** **Magic** and **Rare** items **keep their exact base equipment name** on the top header (e.g., **`Iron Buckler`**, **`Silver Sword`**, **`Briar Ward`**) and display a colored **`Magic Shield`** or **`Rare Sword`** subtitle underneath. Only **`Unique`** items get bespoke names!
+  * **Hold `Alt`** while hovering an item to reveal the gray slot & tier badge next to every modifier — e.g., **`P T3`** (`Prefix Tier 3`) or **`S T4`** (`Suffix Tier 4`) — where **`T1` is the lowest tier (Lvl 1)** scaling up to **`T8` (Lvl 320)** and **`T0` (Exalted/Special)**!
+
+#### Authentic In-Game Tooltip Examples (Holding `Alt`)
+```text
+┌──────────────────────────────────────────────────────────┐
+│  Iron Buckler                              (Blue · Magic)│
+│  Magic Shield · Item level 43 · Potential 65 / 65        │
+├──────────────────────────────────────────────────────────┤
+│  MODIFIERS (1P + 1S — Maximum cap on a Magic item!)      │
+│  • 28% increased item block power                  [P T3]│
+│  • +15% to poison resistance                       [S T3]│
+└──────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────┐
+│  Silver Sword                             (Yellow · Rare)│
+│  Rare Sword · Item level 77 · Potential 50 / 65          │
+├──────────────────────────────────────────────────────────┤
+│  MODIFIERS (3P + 3S — Full 6-mod Rare item!)             │
+│  • 29% increased item damage                       [P T4]│
+│  • Adds 16–21 frost damage                         [P T4]│
+│  • 27% increased ailment buildup while wielding    [P T4]│
+│  • +2.8% to item critical strike chance            [S T4]│
+│  • 14% reduced stamina cost of attacks             [S T4]│
+│  • +12 Strength                                    [S T4]│
+└──────────────────────────────────────────────────────────┘
+```
+> **Pro Crafting Tip (`P` vs `S` Blocking):** If your `Silver Sword` above had only `2 Prefixes` and all **`3 Suffixes` full**, using a **`Great Rune of Ascent`** (+1 property) or applying a `Rune Carver Table` **Enchantment** is **guaranteed to roll a `Prefix`**! Conversely, to remove a bad Suffix without risking your great Prefixes, apply **`Unbinding Glyph of Suffixes`** at the `Runic Anvil`.
+
 * **Drop Gate (`Equipment drop gate = 0`):** Base item types only drop as loot once you have **unlocked their crafting recipe**!
 * **Mimic Chests:** Unopened chests have a **5% chance in dungeons** and **2.5% outdoors** to ambush you as a Mimic!
 * **Mining `Azurite`:** Locate **`Azurite veins`** / **`Rune veins`** (Black Forest onward; abundant in Mountains above 100m). **Pickaxes do NOT work!** Craft a **`Bronze Rune Chisel`**, **`Iron Rune Chisel`**, **`Black Metal Rune Chisel`**, or **`Flametal Rune Chisel`**, then grind raw Azurite in the **`Azurite Kiln`**.
@@ -310,7 +346,14 @@ $$\text{Final Damage} = (\text{Base} + \text{Flat}) \times \text{Skill Factor} \
 | **`Rune of Renewed Trade`** | Right-click while shopping to refresh **Haldor (`Finds`)**, **`Sigrid Far-Road`**, or **`Hallvard Stone-Tally`**! |
 | **`Rune of Guise`** / **`Rune of Resurrection`** | Applies visual transmog / Revives a fallen ally. |
 
-### 8.3 `Runic Anvil`: Potential, Uncommon Alloys & All 16 Glyphs
+### 8.3 `Runic Anvil`: Step-by-Step Workflow, `Potential`, Uncommon Alloys & All 16 Glyphs
+> [!TIP]
+> **Common Question — Do I NEED Uncommon Ore (`Alloys`) to upgrade gear on the `Runic Anvil`?**
+> **NO!** Standard item quality upgrades (`Quality 1 → 2 → 3 → 4`) still happen at your **`Workbench` / `Forge` / `Black Forge`** using regular metals. The **`Runic Anvil`** is specifically for **forging and editing magic `Prefixes` and `Suffixes`**:
+> 1. **Forging WITHOUT Alloys (Raw `Forge`):** Place any eligible `Common`, `Magic`, or `Rare` item on the `Runic Anvil` with just `Azurite Dust` and click **`Forge`** → it immediately becomes a **full 6-mod `Rare` (`3P + 3S`)** (`2P + 2S` on Jewels/Trinkets) with completely random properties!
+> 2. **Target-Forging WITH Alloys (`Uncommon Ore` → `Alloy`):** Slotting 1 or more **Alloys** before clicking **`Forge`** costs **0 extra `Potential`** and makes matching affix families **5x more likely (~1/3 of rolls)**! *(Upgrades **`Iron Vise`**, **`Silver Matrix`** + Runecarver mastery **`Runic Vise`** unlock up to **4 anvil slots**).*
+> 3. **Surgical Upgrades WITHOUT Reforging (`Apply glyph`):** Place a **Main Glyph** by itself (no Alloy) and the button switches to **`Apply glyph`** — letting you add **`+1 Quality`** (`Glyph of Brokkr`), **`×1.25 Durability`** (`Reinforcing Glyph`), **`+5 Item Level`** (`Glyph of Ascension`), or strip 1 bad affix (`Sifting Glyph` / `Unbinding Glyph`) **while keeping your existing modifiers intact**!
+
 Normal/Magic/Rare gear starts with **65 Potential** (`BaseDust = 30 Azurite Dust`, **5% base Critical Craft chance** halving Potential cost). At 0 Potential, the item works normally but can no longer be crafted on the `Runic Anvil`.
 
 * **Uncommon Ores -> Alloys (Smelt 1:1 in `Smelter`):** Adding an **Alloy** on the **`Runic Anvil`** costs **0 Potential** (`+5` or `+8 Azurite Dust`) and makes matching affix families **5x more likely (~1/3 of rolls)**:

@@ -283,8 +283,44 @@ $$\text{Final Damage} = (\text{Base} + \text{Flat}) \times \text{Skill Factor} \
 
 ## 8. Loot, Raridades e Runic Crafting Completo
 
-### 8.1 Regras de Loot, Raridade e Azurite
-* **Raridades de Itens:** **Common** (`0` affixes, craftado por você) | **Magic** (`1–2` affixes: máx `1 Prefix + 1 Suffix`) | **Rare** (`3–6` affixes: máx `3P + 3S`; em Jewels e Trinkets: `3–4` affixes, máx `2P + 2S`) | **Unique** (propriedades exclusivas; reparo custa **`5 Azurite Dust`** na `Rune Carver Table` ou `Runic Anvil`) | **Legendary** (forjado na `Looking-Glass Anvil`).
+### 8.1 Regras de Loot, Raridade, Como Ler o Tooltip (`1P + 1S` vs `3P + 3S`) e Azurite
+* **Raridades e Limite de "Gavetas" (`P` = `Prefix`, `S` = `Suffix`):**
+  * **`Common` (Branco):** `0P + 0S` (`0` modificadores aleatórios — item recém-criado na `Workbench`/`Forge`).
+  * **`Magic` (Azul):** `1–2` modificadores, sendo **no máximo `1 Prefix + 1 Suffix` (`1P + 1S`)**. Nunca cai nem rola 2 Prefixes ou 2 Suffixes num item azul!
+  * **`Rare` (Amarelo):** `3–6` modificadores, sendo **no máximo `3 Prefixes + 3 Suffixes` (`3P + 3S`)** *(em `Jewels` e `Trinkets` raros: `3–4`, máx `2P + 2S`)*.
+  * **`Unique` (Laranja):** Nome e propriedades próprias fixas (ex: `Millstones of the Thornwall`); reparo custa **`5 Azurite Dust`** na `Rune Carver Table` ou `Runic Anvil`.
+  * **`Legendary` (Vermelho):** Fusão de 1 `Rare` + 1 `Unique` na `Looking-Glass Anvil`.
+  * *(Nota: **`Base properties` / Implicits** — o bônus fixo no topo de Rings, Belts e Crossbows — **não ocupam** vaga de `P` nem de `S`. Já **1 `Enchantment`** da `Rune Carver Table` **ocupa** 1 vaga livre de `P` ou `S`!)*
+* **Como os Nomes dos Itens Aparecem no Jogo (`Segure Alt` no Tooltip!):**
+  * Diferente de Diablo/EpicLoot (que renomeia o título do item para *"Shield of the Undying"*), no **Path of Valheiman** os itens **Magic** e **Rare** **mantêm o nome original do equipamento** no topo do card (ex: **`Iron Buckler`**, **`Silver Sword`**, **`Briar Ward`**) e mostram o subtítulo colorido da raridade logo abaixo (**`Magic Shield`**, **`Rare Sword`**). Apenas itens **`Unique`** mudam de nome!
+  * **Segure `Alt`** passando o mouse sobre o item: o jogo exibe ao lado de cada linha a etiqueta cinza exata da gaveta e do Tier — por exemplo **`P T3`** (`Prefix Tier 3`) ou **`S T4`** (`Suffix Tier 4`) — onde **`T1` é o tier inicial (Lvl 1)**, subindo até **`T8` (Lvl 320)** e **`T0` (Exalted/Especial)**!
+
+#### Exemplos Reais de Tooltips como Ocorrem Dentro do Jogo (Segurando `Alt`)
+```text
+┌──────────────────────────────────────────────────────────┐
+│  Iron Buckler                              (Azul · Magic)│
+│  Magic Shield · Item level 43 · Potential 65 / 65        │
+├──────────────────────────────────────────────────────────┤
+│  MODIFIERS (1P + 1S — Limite máximo de um item Magic!)   │
+│  • 28% increased item block power                  [P T3]│
+│  • +15% to poison resistance                       [S T3]│
+└──────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────┐
+│  Silver Sword                             (Amarelo · Rare)│
+│  Rare Sword · Item level 77 · Potential 50 / 65          │
+├──────────────────────────────────────────────────────────┤
+│  MODIFIERS (3P + 3S — Item Rare completo com 6 afixos!)  │
+│  • 29% increased item damage                       [P T4]│
+│  • Adds 16–21 frost damage                         [P T4]│
+│  • 27% increased ailment buildup while wielding    [P T4]│
+│  • +2.8% to item critical strike chance            [S T4]│
+│  • 14% reduced stamina cost of attacks             [S T4]│
+│  • +12 Strength                                    [S T4]│
+└──────────────────────────────────────────────────────────┘
+```
+> **Dica de Ouro (`P` vs `S`):** Se a sua `Silver Sword` acima tivesse apenas `2 Prefixes` e já estivesse com os **`3 Suffixes` lotados**, usar uma **`Great Rune of Ascent`** (+1 propriedade) ou aplicar um **Enchantment** na `Rune Carver Table` **obrigatoriamente adicionaria um `Prefix`**! E se quiser remover um Suffix ruim sem arriscar seus Prefixes perfeitos, use o **`Unbinding Glyph of Suffixes`** na `Runic Anvil`.
+
 * **Drop Gate (`Equipment drop gate = 0`):** Um item base só começa a cair como loot mágico/raro depois que você **desbloqueou a receita dele** (conheceu todos os materiais)!
 * **Mimic Chests:** Baús nunca abertos têm **5% de chance em dungeons** e **2,5% na superfície** de virarem um Mimic!
 * **Mineração de `Azurite`:** Encontre **`Azurite veins`** (Black Forest em diante; muito comuns nas Mountains acima de 100m). **Picareta não funciona!** Fabrique um **`Bronze Rune Chisel`**, **`Iron Rune Chisel`**, **`Black Metal Rune Chisel`** ou **`Flametal Rune Chisel`**. Veios dão `Azurite`, `Divine Azurite` ou `Corrupted Azurite` (cinzéis mágicos podem até transformar um veio comum em Divine ou Corrupted ao bater!). Moa tudo no **`Azurite Kiln`**.
@@ -315,7 +351,14 @@ $$\text{Final Damage} = (\text{Base} + \text{Flat}) \times \text{Skill Factor} \
 | **`Rune of Renewed Trade`** | Dê Right-Click nela com a loja aberta para renovar na hora o estoque de **Haldor (`Finds`)**, **`Sigrid Far-Road`** ou **`Hallvard Stone-Tally`**! |
 | **`Rune of Guise`** / **`Rune of Resurrection`** | Aplica aparência visual (Transmog) / Ressuscita aliado caído. |
 
-### 8.3 `Runic Anvil`: Potential, Uncommon Alloys e Todos os 16 Glyphs
+### 8.3 `Runic Anvil`: Passo a Passo, `Potential`, Uncommon Alloys e Todos os 16 Glyphs
+> [!TIP]
+> **Dúvida Clássica — Preciso de Minério Incomum (`Alloy`) para usar a `Runic Anvil`?**
+> **NÃO!** Subir o nível normal da peça (`Quality 1 → 2 → 3 → 4`) continua sendo na **`Workbench` / `Forge` / `Black Forge`** com ferro/bronze comum. Já a **`Runic Anvil`** serve para **forjar/editar os `Prefixes` e `Suffixes` mágicos**:
+> 1. **Forja sem Alloy (`Forge` puro):** Coloque qualquer equipamento (`Common`, `Magic` ou `Rare`) na `Runic Anvil` só com `Azurite Dust` e clique em **`Forge`** → ele vira imediatamente um **`Rare` completo com 6 propriedades novas (`3P + 3S`)** (ou `2P + 2S` em Jewels/Trinkets), 100% aleatórias!
+> 2. **Forja Direcionada COM Alloy (`Uncommon Ore` → `Alloy`):** Colocar 1 ou mais **Alloys** nos slots antes de clicar em **`Forge`** **NÃO custa `Potential` extra** e faz os Prefixes/Suffixes daquele tema saírem **5x mais (~1/3 das rolagens)**! *(Upgrades **`Iron Vise`**, **`Silver Matrix`** + mastery **`Runic Vise`** abrem até **4 slots** na bigorna).*
+> 3. **Melhoria Cirúrgica sem Reforjar (`Apply glyph`):** Coloque um **Main Glyph** sozinho (sem Alloy) e o botão vira **`Apply glyph`** — permitindo dar **`+1 Quality`** (`Glyph of Brokkr`), **`×1.25 Durability`** (`Reinforcing Glyph`), **`+5 Item Level`** (`Glyph of Ascension`) ou remover só 1 afixo ruim (`Sifting Glyph` / `Unbinding Glyph`) **sem perder os bônus que o item já tem**!
+
 Todo equipamento normal/mágico/raro tem **65 Potential** (`BaseDust = 30 Azurite Dust`, **5% base Critical Craft chance** que gasta metade do Potential). Quando o Potential zera, o item continua funcionando normalmente, mas não pode mais ser editado na `Runic Anvil`.
 
 * **Uncommon Ores -> Alloys (Fundidas 1:1 na `Smelter`):** Minerar depósitos comuns tem chance de dropar minérios incomuns (ou de achar veios próprios como `Hot iron deposit`). Na **`Runic Anvil`**, colocar uma **Alloy** **não custa Potential** (`+5` ou `+8 Azurite Dust`) e faz os afixos daquele tema saírem **5x mais (~1/3 das rolagens)** na forja Rare:
