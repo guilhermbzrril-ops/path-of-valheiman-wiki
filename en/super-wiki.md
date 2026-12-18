@@ -25,9 +25,10 @@
 7. [Exact Combat Math, Defences & Ailments](#7-exact-combat-math-defences--ailments)
 8. [Loot, Rarities & Complete Runic Crafting](#8-loot-rarities--complete-runic-crafting)
    - [All Runes & Punches](#82-all-runes--punches-right-click-in-bag)
-   - [Runic Anvil: Potential, Uncommon Alloys & All 16 Glyphs](#83-runic-anvil-potential-uncommon-alloys--all-16-glyphs)
-   - [Rune Carver Table: Enchantments (T1–T5 & T0 Exalted)](#84-enchantments-at-the-rune-carver-table-scrolls-t1t5--t0)
+   - [Runic Anvil: Step-by-Step Workflow, Potential, Uncommon Alloys & All 16 Glyphs](#83-runic-anvil-step-by-step-workflow-potential-uncommon-alloys--all-16-glyphs)
+   - [Rune Carver Table: Enchantments (T1–T5, Bosses & All T0 Exalted)](#84-enchantments-at-the-rune-carver-table-scrolls-t1t5-bosses--all-t0-exalted)
    - [Essences, Sigils, Lord's Brands & Corruption](#85-essences-sigils-lords-brands--corruption)
+   - [Complete Practical Walkthrough: Crafting a Shield & Sword from Scratch](#86-complete-practical-walkthrough-crafting-a-shield--sword-from-scratch)
 9. [World Encounters, New Bosses & Merchants](#9-world-encounters-new-bosses--merchants)
    - [Rune Monoliths, Rungard & Morgrim](#91-rune-monoliths--bosses-rungard-and-morgrim)
    - [Blight Mist, Pacts & Mist Mother](#92-blight-mist-pacts--mist-mother)
@@ -354,35 +355,59 @@ $$\text{Final Damage} = (\text{Base} + \text{Flat}) \times \text{Skill Factor} \
 > 2. **Target-Forging WITH Alloys (`Uncommon Ore` → `Alloy`):** Slotting 1 or more **Alloys** before clicking **`Forge`** costs **0 extra `Potential`** and makes matching affix families **5x more likely (~1/3 of rolls)**! *(Upgrades **`Iron Vise`**, **`Silver Matrix`** + Runecarver mastery **`Runic Vise`** unlock up to **4 anvil slots**).*
 > 3. **Surgical Upgrades WITHOUT Reforging (`Apply glyph`):** Place a **Main Glyph** by itself (no Alloy) and the button switches to **`Apply glyph`** — letting you add **`+1 Quality`** (`Glyph of Brokkr`), **`×1.25 Durability`** (`Reinforcing Glyph`), **`+5 Item Level`** (`Glyph of Ascension`), or strip 1 bad affix (`Sifting Glyph` / `Unbinding Glyph`) **while keeping your existing modifiers intact**!
 
-Normal/Magic/Rare gear starts with **65 Potential** (`BaseDust = 30 Azurite Dust`, **5% base Critical Craft chance** halving Potential cost). At 0 Potential, the item works normally but can no longer be crafted on the `Runic Anvil`.
+Normal/Magic/Rare gear starts with **65 Potential** (`BaseCost = 0 Potential`, `BaseDust = 30 Azurite Dust`, **5% base Critical Craft chance** halving Potential cost). **Crucial `v7.5.7` Mechanic:** Clicking **`Forge`** with only **`Azurite Dust` + `Alloys` (no Glyphs) costs `0 Potential`** — only **Glyphs** spend `Potential`! At `0` Potential, the item still works normally, but the `Runic Anvil` locks out further actions.
 
-* **Uncommon Ores -> Alloys (Smelt 1:1 in `Smelter`):** Adding an **Alloy** on the **`Runic Anvil`** costs **0 Potential** (`+5` or `+8 Azurite Dust`) and makes matching affix families **5x more likely (~1/3 of rolls)**:
-  * **`Ember Steel`** (`Hot Iron Ore` — Fire) | **`Rime Steel`** (`Frost Iron Ore` — Frost) | **`Elemental Alloy`** (`Thunder Copper Ore` — Elemental) | **`Bog Bronze`** (`Bog Scrap` — Poison/DoT) | **`Barrow Silver`** (`Barrow Silver Ore` — Spirit/Minions) | **`War Steel`** (`Scarlet Tin Ore` — Physical/Melee) | **`Flying Rune Alloy`** (`Arrow Copper Ore` — Projectiles/Ranged) | **`Whisper Silver`** (`Whisper Silver Ore` — Spells/Eitr) | **`Bastion Alloy`** (`Heavy Tin Ore` — Defences/Block) | **`Ancestral Alloy`** (`Runebearing Copper Ore` — Attributes/Resources/Craft) | **`Wayfarer Alloy`** (`Wind Tin Ore` — Movement/Speed).
+* **Quick Map — Where Each Material Goes:**
+  1. **`Uncommon Ores` → `Alloys` (`Runic Anvil` Slots):** Raw uncommon ores do **not** go directly into the anvil — smelt them `1:1` in a regular **`Smelter`** into **`Alloys`** first. Each Alloy costs **`0 Potential`** (`+5` or `+8 Azurite Dust`) and makes matching affix families **~5x more likely (~35% of rolls)**:
+     * **`Ember Steel`** (`Hot Iron Ore`, `+5 Dust` — Fire) | **`Rime Steel`** (`Frost Iron Ore`, `+5 Dust` — Frost) | **`Elemental Alloy`** (`Thunder Copper Ore`, `+5 Dust` — Elemental) | **`Bog Bronze`** (`Bog Scrap`, `+5 Dust` — Poison/DoT) | **`Barrow Silver`** (`Barrow Silver Ore`, `+5 Dust` — Spirit/Minions) | **`War Steel`** (`Scarlet Tin Ore`, `+5 Dust` — Physical/Melee) | **`Flying Rune Alloy`** (`Arrow Copper Ore`, `+8 Dust` — Projectiles/Ranged) | **`Whisper Silver`** (`Whisper Silver Ore`, `+8 Dust` — Spells/Eitr) | **`Bastion Alloy`** (`Heavy Tin Ore`, `+5 Dust` — Defences/Block) | **`Ancestral Alloy`** (`Runebearing Copper Ore`, `+5 Dust` — Health/Regen/Attributes) | **`Wayfarer Alloy`** (`Wind Tin Ore`, `+5 Dust` — Movement/Speed).
+  2. **`Glyphs` (`Runic Anvil` Slots):** Spend `Potential` (on top of the `30 Azurite Dust` action base cost). Combine with Alloys in **`Forge`** mode or use solo in **`Apply glyph`** mode.
+  3. **`Sigils` (Socketed into the Item in Your Bag, NOT in Anvil Slots):** Open `1–3 Sockets` with **`Runic Punch`**, upgrade a socket to gold with **`Divine Punch`** (**Divine Socket = `×1.5` / `+50%` Sigil power multiplier!**), and `Right-Click` the **`Sigil`** in your bag onto the item!
 
-* **All 16 `Runic Anvil` Glyphs:**
+* **All 16 `Runic Anvil` Glyphs (with Exact `Potential` & `Dust` Costs):**
 
-| Glyph Name | First Biome | `Runic Anvil` Effect |
+| Glyph Name | First Biome | Added Cost (`+30 Base Dust`) | `Runic Anvil` Effect |
+| :--- | :---: | :---: | :--- |
+| **`Glyph of Three Knots`** | Meadows | `8 Pot` · `+10 Dust` · `+10 Divine` | Forges **4 properties instead of 6** (`2P + 2S`), making the **highest available tier 2x more likely**. |
+| **`Glyph of the Norns`** | Black Forest | `5 Pot` · `+5 Dust` | Rolls numeric values **twice** within each tier and keeps the higher roll. |
+| **`Glyph of Cleansing`** | Black Forest | `10 Pot` · `+5 Dust` | Strips **all** prefixes and suffixes while keeping base, quality, and sockets. |
+| **`Reinforcing Glyph`** | Black Forest | `10 Pot` · `+5 Dust` | Permanently multiplies item **Max Durability by ×1.25** per use! |
+| **`Glyph of the Depths`** | Swamp | `5 Pot` · `+10 Dust` · `+10 Divine` | Makes rare low-weight properties **3x more likely** when forging. |
+| **`Glyph of Ascension`** | Swamp | `10 Pot` · `+5 Dust` | Raises **+5 Item Level** up to cap (unlocking higher affix tiers!). |
+| **`Unbinding Glyph of Prefixes`** / **`Suffixes`** | Swamp | `5 Pot` · `+5 Dust` | Removes **1 random Prefix** (or **1 random Suffix**). |
+| **`Glyph of Echo`** | Mountain | `4 Pot` · `+10 Dust` · `+10 Divine` | **35% chance** to preserve each other Alloy and Glyph used in the action. |
+| **`Glyph of Delay`** | Mountain | `2 Pot` · `+5 Dust` | **30% chance** to spend **0 Potential** on the action! |
+| **`Glyph of Memory`** | Plains | `10 Pot` · `+15 Dust` · `+30 Divine` | Preserves **1 random existing property** when reforging. |
+| **`Sifting Glyph`** | Plains | `10 Pot` · `+15 Dust` · `+30 Divine` | Guaranteed to remove a property of the **weakest tier** on the item! |
+| **`Glyph of Tempering`** | Mistlands | `10 Pot` · `+10 Dust` · `+10 Divine` | When forging with Alloys, rolls **tier twice** on alloy-themed properties and keeps the better tier. |
+| **`Glyph of the Last Heat`** | Mistlands | `20 Pot` · `+15 Dust` · `+30 Divine` | Rolls alloy-themed tiers **3 times** (or gambles 50% upgrade tiers / 50% burn Potential). |
+| **`Glyph of Brokkr`** | Ashlands | `15 Pot` · `+15 Dust` · `+30 Divine` | Permanently adds **+1 Quality** while keeping all existing properties! |
+| **`Glyph of the Void`** | Deep North | `35 Pot` · `+15 Dust` · `+30 Divine` | **25% chance** to add a **Phantom Socket** beyond the 3-socket cap! (2nd: `8.3%`, 3rd: `2.8%`). |
+
+### 8.4 Enchantments at the `Rune Carver Table` (Scrolls T1–T5, Bosses & All T0 Exalted)
+* **Costs `0 Potential`!** Applying, removing, or swapping enchantments in the **`Enchant`** tab of the `Rune Carver Table` never spends item `Potential`.
+* **The 3 Scroll Types (`Right-Click` in bag to permanently unlock for your character):**
+  * **`Scroll of Enchantment`** (themes: *Fire, Frost, Lightning, Poison, Spirit, War, Archery, Sorcery, Warding, Vitality, Travel, Craft, Gathering*, `I`–`V`): Drops from chests (3%), dungeon chests (12%), elites (4–8%), and bosses (60%). Unlocks tiers **`T1`–`T5`**.
+  * **`Scroll of Ancient Will`** (*Eikthyr, Bonemass, Moder, Yagluth, The Queen, Fader, Rungard, Morgrim, Mist Mother, The Reflection*): Drops from Bosses and unlocks **Boss-exclusive enchantments** (`T1` *Faded* through `T5` *Undying*).
+  * **`Scroll of Exalted Enchantment`** (`8%` from bosses above Mistlands level): Unlocks the special **Tier `T0`**!
+* **Placement Rules:** Maximum **`1 Enchantment` per item** (`Common`, `Magic`, or `Rare`; enchanting a plain `Common` item upgrades it to `Magic`), occupying **1 open `Prefix` or `Suffix` slot** without duplicating an affix group already on the item.
+* **Costs:** `T1` = 20 `Azurite Dust` | `T2` = 40 Dust | `T3` = 70 Dust | `T4` = 110 Dust + 10 `Divine Azurite Dust` | `T5` = 160 Dust + 25 Divine Dust | **`T0`** = 250 Dust + 60 Divine Dust | **Remove Enchantment** = **`10 Azurite Dust`**.
+
+#### All Special `T0` Exalted Enchantments
+| `T0` Enchantment | Slot & Affix Side | Exact Code Effect |
 | :--- | :---: | :--- |
-| **`Glyph of Three Knots`** | Meadows | Forges **4 properties instead of 6** (2P + 2S), making the **highest available tier 2x more likely**. |
-| **`Glyph of the Norns`** | Black Forest | Rolls numeric values **twice** within each tier and keeps the higher roll. |
-| **`Glyph of Cleansing`** | Black Forest | Strips **all** prefixes and suffixes while keeping base, quality, and sockets. |
-| **`Reinforcing Glyph`** | Black Forest | Permanently multiplies item **Max Durability by ×1.25** per use! |
-| **`Glyph of the Depths`** | Swamp | Makes rare low-weight properties **3x more likely** when forging. |
-| **`Glyph of Ascension`** | Swamp | Raises **+5 Item Level** up to cap (unlocking higher affix tiers!). |
-| **`Unbinding Glyph of Prefixes`** / **`Suffixes`** | Swamp | Removes **1 random Prefix** (or **1 random Suffix**). |
-| **`Glyph of Echo`** | Mountain | **35% chance** to preserve each other Alloy and Glyph used in the action. |
-| **`Glyph of Delay`** | Mountain | **30% chance** to spend **0 Potential** on the action! |
-| **`Glyph of Memory`** | Plains | Preserves **1 random existing property** when reforging. |
-| **`Sifting Glyph`** | Plains | Guaranteed to remove a property of the **weakest tier** on the item! |
-| **`Glyph of Tempering`** | Mistlands | When forging with Alloys, rolls **tier twice** on alloy-themed properties and keeps the better tier. |
-| **`Glyph of the Last Heat`** | Mistlands | Rolls alloy-themed tiers **3 times** (or gambles 50% upgrade tiers / 50% burn Potential). |
-| **`Glyph of Brokkr`** | Ashlands | Permanently adds **+1 Quality** while keeping all existing properties! |
-| **`Glyph of the Void`** | Deep North | **25% chance** to add a **Phantom Socket** beyond the 3-socket cap! (2nd: `8.3%`, 3rd: `2.8%`). |
-
-### 8.4 Enchantments at the `Rune Carver Table` (Scrolls T1–T5 & T0)
-* Drop **`Scroll of Enchantment`** (biome-themed), **`Scroll of Ancient Will`** (Boss-exclusive enchantments), and **`Scroll of Exalted Enchantment`** (8% from high bosses, unlocks special **Tier `T0`**!).
-* Every Common, Magic, or Rare item holds **1 Enchantment** in an open Prefix/Suffix slot (removal costs **`10 Azurite Dust`**).
-* **Costs:** `T1` = 20 `Azurite Dust` | `T2` = 40 Dust | `T3` = 70 Dust | `T4` = 110 Dust + 10 `Divine Azurite Dust` | `T5` = 160 Dust + 25 Divine Dust | **`T0`** = 250 Dust + 60 Divine Dust.
+| **`First Blood`** | `Prefix` · Weapon | Your **first hit** on an unhurt enemy deals **`×2` damage**! |
+| **`Rhythm`** | `Suffix` · Weapon | Every consecutive hit on one enemy grants **`+3% increased attack speed`**, up to `8` times (**`+24%`**; resets on miss or `3 s` idle). |
+| **`Cruel Eye`** | `Suffix` · Weapon | A critical hit on an afflicted enemy **prolongs its ailments by `+2 s`**. |
+| **`Riposte`** | `Suffix` · Shield | Parrying readies one counter for `3 s`: your next melee hit against that enemy **ignores `25%` of its armour**! |
+| **`Last Breath`** | `Prefix` · Armour / Shield | A lethal hit leaves you alive at **`1 Health`** (`300 s` cooldown). |
+| **`Answering Heat`** | `Suffix` · Armour / Shield | Any enemy whose Fire attack hits you **catches fire itself** (`100%` of the Fire hit). |
+| **`Rime`** | `Suffix` · Armour / Shield | Any enemy that hits you is **`Chilled`**. |
+| **`Grounding`** | `Suffix` · Armour / Shield | **`Shock` cannot build on you**; incoming Lightning hits add **`50%` of their damage to your next attack**! |
+| **`Antidote`** | `Suffix` · Armour / Shield | **`25%` of Poison ticking on you heals you** instead! |
+| **`Anvil`** | `Prefix` · Heavy Armour | Hits weaker than **`5%` of your Maximum Health** deal **zero damage**! |
+| **`Shade`** | `Prefix` · Evasion Armour | Evading a blow makes enemies **lose sight of you for `1 s`**. |
+| **`Light Step`** | `Suffix` · Legs | Shallow water and swamps **no longer slow you**. |
+| **`Unbreakable`** | `Suffix` · Weapon / Armour / Shield / Tool | Massive reduction in durability loss. |
 
 ### 8.5 Essences, Sigils, Lord's Brands & Corruption
 * **4 Stages (`Faded` -> `Smouldering` -> `Raging` -> `Undying`):**
@@ -391,6 +416,89 @@ Normal/Magic/Rare gear starts with **65 Potential** (`BaseDust = 30 Azurite Dust
   * **Sigils:** Crafted from `1 Blank Runestone + 1 Essence + Azurite/Divine Dust`. Stage power: `Faded` **30%**, `Smouldering` **45%**, `Raging` **65%**, `Undying` **100%** (+50% more in a **Divine Socket**!).
 * **Lord's Brands (`25%` from Bosses):** Ascends an item's base to the next biome tier, or ascends an entire biome at an **`Altar of Power`**!
 * **`Rune of Corruption` Outcome Weights:** `~30%` no change (Corrupted tag) | `~20%` rerolls values (±20%, 15% chance to lose 1 affix) | `~17%` **fills all empty slots into a 6-mod Rare** | `~15%` **grants a powerful Corrupted Implicit** (+1 quality, +25% all affixes, +25% sigil power, +1 socket, etc.) | `~8%` shifts all affix tiers ±1 | `~5%` transforms into another item of same base | `~5%` **destroys the item**!
+
+### 8.6 Complete Practical Walkthrough: Crafting a Shield & Sword from Scratch
+
+Below is an end-to-end example taking **a clean freshly forged `Silver Shield` and `Silver Sword`** in the Mountains (`Item level 77`, unlocking up to natural **`Tier 4 / T4`** affixes) through the **`Runic Anvil`**, **Sockets & `Sigils`**, and **`Rune Carver Table` Enchantments**:
+
+#### 🛡️ Example A: Clean `Silver Shield` → Parry Tank Shield (`3P + 3S` + `Riposte T0` + `Sigil`)
+
+1. **Fresh `Forge` Base:** `Common Shield · Item level 77 · Potential 65 / 65 · Durability 200 · 0P + 0S`.
+2. **Step 1 — Target-Forging on the `Runic Anvil` (`Forge`):**
+   * Smelt `Heavy Tin Ore` → **`Bastion Alloy`** and `Runebearing Copper Ore` → **`Ancestral Alloy`** in your `Smelter`.
+   * Load all 4 `Runic Anvil` slots:
+     * **Slot 1 — `Bastion Alloy`** (`0 Pot`, `+5 Dust`): **~5x odds** (~35% roll share) for *Block, Armour & Resistances*.
+     * **Slot 2 — `Ancestral Alloy`** (`0 Pot`, `+5 Dust`): **~5x odds** for *Max Health, Regen & Attributes*.
+     * **Slot 3 — `Glyph of Tempering`** (`+10 Pot`, `+10 Dust`, `+10 Divine`): Rolls **Tier (`T1..T4`) twice** on alloy-matching properties and keeps the higher Tier!
+     * **Slot 4 — `Glyph of the Norns`** (`+5 Pot`, `+5 Dust`): Rolls **numeric values twice** within each Tier and keeps the higher number!
+   * *Total `Forge` Cost:* **`15 Potential`** (`50/65` left) + **`55 Azurite Dust`** (`30 base + 25`) + **`10 Divine Azurite Dust`**.
+   * *Result:* Full **`3P + 3S` `Rare`** shield (5 `T4` rolls + 1 weaker `T3` Suffix: `[S T3] 14% increased health regeneration`).
+3. **Step 2 — Durability Boost & Opening an Enchant Slot (`Apply glyph`):**
+   * Apply **`Reinforcing Glyph`** solo (`10 Pot`, `35 Dust`) → **Max Durability `×1.25`** (`200 → 250`, `40/65 Pot` left).
+   * Because `Prefixes 3/3 · Suffixes 3/3` is full (blocking `Rune Carver Table` enchanting!), apply **`Sifting Glyph`** solo (`10 Pot`, `45 Dust`, `30 Divine`) → **guaranteed to strip the weakest tier** (`[S T3]`), leaving **`3P + 2S`** (`1 open Suffix`, `30/65 Pot` left)!
+4. **Step 3 — Golden Divine Socket + `Sigil` (in Bag):**
+   * Use **`Runic Punch`** (`1 Socket`) + **`Divine Punch`** (**Divine Socket = `×1.5` power multiplier**) and socket **`Raging Sigil of the Frost Wing`** (`65% × 1.5 = 97.5%` max power → `29.2%` of parried damage chills the attacker!).
+5. **Step 4 — `Rune Carver Table` Enchanting (`Enchant` Tab — `0 Potential` Cost!):**
+   * Into the open `Suffix` slot, apply **`+24% increased parry bonus` (`T4`, `110 Dust + 10 Divine`)** *or* Exalted **`Riposte` (`T0`, `250 Dust + 60 Divine`)**!
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│  Silver Shield                             (Yellow · Rare)│
+│  Rare Shield · Item level 77 · Potential 30 / 65         │
+│  Block Power: 83 (+38%) · Parry: 1.5x · Durability: 250  │
+├──────────────────────────────────────────────────────────┤
+│  MODIFIERS (3P + 3S — With 1 Enchanted Suffix!)          │
+│  • 38% increased item block power                  [P T4]│
+│  • +29 to maximum health                           [P T4]│
+│  • +15 armour                                      [P T4]│
+│  • +20% to fire resistance                         [S T4]│
+│  • +19% to frost resistance                        [S T4]│
+│  ✦ Riposte: parrying readies one counter for 3 s. [Ench ]│
+│    Your next melee hit ignores 25% enemy armour.  [S T0 ]│
+├──────────────────────────────────────────────────────────┤
+│  SOCKETS (1/1 — Divine Socket ×1.5)                      │
+│  ◆ Raging Sigil of the Frost Wing:                       │
+│    Parrying chills the attacker as a frost hit of 29.2%  │
+│    of the parried damage                                 │
+└──────────────────────────────────────────────────────────┘
+```
+
+#### ⚔️ Example B: Clean `Silver Sword` → `6/6` Physical/Fire Sword (`0 Pot` Trick + `Three Knots` + `Yagluth Enchant`)
+
+1. **Fresh `Forge` Base (Upgraded to Quality 4):** `Common Sword · Quality 4 · Item level 77 · Potential 65 / 65 · 0P + 0S`.
+2. **Optional `0 Potential` Rolling Trick:** Slotting only **`War Steel`** (`Scarlet Tin Ore`) + **`Ember Steel`** (`Hot Iron Ore`) with **no Glyphs** costs **`0 Potential`** and `40 Azurite Dust` per **`Forge`** click!
+3. **Step 1 — High-Tier `2P + 2S` Forging on the `Runic Anvil` (`Forge`):**
+   * Slot **`War Steel`** (`0 Pot`, `+5 Dust` — ~5x Physical/Crit) + **`Ember Steel`** (`0 Pot`, `+5 Dust` — ~5x Fire/Burn) + **`Glyph of Three Knots`** (`+8 Pot`, `+10 Dust`, `+10 Divine` — rolls **`2P + 2S`** with **2x chance for max Tier `T4`**, intentionally leaving **`1 Prefix` and `1 Suffix` open**!) + **`Glyph of Tempering`** (`+10 Pot`, `+10 Dust`, `+10 Divine` — rolls Tier twice).
+   * *Cost:* `18 Potential` (`47/65` left) + `60 Azurite Dust` + `20 Divine Azurite Dust`.
+4. **Step 2 — Breaking Past Max Quality (`Glyph of Brokkr`) + `Sigil`:**
+   * Apply **`Glyph of Brokkr`** solo (`15 Pot`, `45 Dust`, `30 Divine`) → **`+1 permanent Quality` (`Quality 4 → 5`)** keeping all affixes! *(`32/65 Pot` left)*.
+   * In bag, open a socket with **`Runic Punch`** + **`Divine Punch`** (`×1.5`) and socket **`Undying Sigil of the Ashen Crown`** (`7.5% × 1.5 = 11.25%` of weapon physical damage gained as Extra Fire Damage!).
+5. **Step 3 — `Rune Carver Table` Enchant + Finishing `6/6` with `Great Rune of Ascent`:**
+   * At the `Rune Carver Table` (`Prefixes 2/3 · Suffixes 2/3`), since the sword already has `% increased item damage`, same-group mods like `First Blood` are blocked. Into the **3rd open Prefix**, apply **`Scroll of Ancient Will: Yagluth` (`T4`, `110 Dust + 10 Divine`)**: **`Gain 6.4% of Physical Damage as Extra Fire Damage`**! *(Prefixes are now `3/3`, leaving only `1 Suffix` open!)*.
+   * In bag, right-click **`Great Rune of Ascent`** onto the sword: because all 3 Prefixes are locked full, it is **100% forced to roll the final `Suffix`** (e.g., `+6.2% increased attack speed`), completing your `6/6` weapon!
+   * *(Ultra-Endgame Tip: using a **`Rune of the Crimson Seal`** on this `6/6` sword has a `1/6` chance to seal the Enchantment, converting it into a permanent normal affix and freeing the Enchantment limit again!).*
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│  Silver Sword +1                           (Yellow · Rare)│
+│  Rare Sword · Quality 5 · Item level 77 · Potential 32/65│
+│  Slash: 129 (+30% local) · Fire: 17–22 · Spirit: 45      │
+├──────────────────────────────────────────────────────────┤
+│  MODIFIERS (Full 3P + 3S!)                               │
+│  • 30% increased item damage                       [P T4]│
+│  • Adds 17–22 fire damage                          [P T4]│
+│  ✦ Gain 6.4% of Physical Damage as Extra Fire     [Ench ]│
+│                                                   [P T4 ]│
+│  • +2.9% to item critical strike chance            [S T4]│
+│  • 44% increased burning build-up                  [S T4]│
+│  • 6.2% increased attack speed (via Rune of Ascent)[S T4]│
+├──────────────────────────────────────────────────────────┤
+│  SOCKETS (1/1 — Divine Socket ×1.5)                      │
+│  ◆ Undying Sigil of the Ashen Crown:                     │
+│    Gain 11.25% of this weapon's physical damage as       │
+│    extra fire damage                                     │
+└──────────────────────────────────────────────────────────┘
+```
 
 ---
 
